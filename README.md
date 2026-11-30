@@ -1,3 +1,6 @@
+<div align="center">
+  <img src="https://vercel.app" />
+</div>
 # <span style="color: #C8B6FF;">Анализ зарплат в Data Science (2020–2023)</span>
 
 Учебный проект по разведочному анализу данных (EDA) на Python с использованием библиотек `pandas`, `matplotlib` и `seaborn`.
